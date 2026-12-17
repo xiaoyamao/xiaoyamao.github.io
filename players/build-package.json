@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "amplitudejs": "^5.3.2",
+    "aplayer": "^1.10.1",
+    "esbuild": "^0.28.2",
+    "mediaelement": "^7.0.7",
+    "plyr": "^3.8.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-h5-audio-player": "^3.9.3",
+    "shikwasa": "^2.2.1",
+    "wavesurfer.js": "^7.12.1"
+  }
+}
