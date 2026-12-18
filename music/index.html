@@ -5,7 +5,7 @@
 <base href="/music/">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' wss://154.40.58.98:8449 https://154.40.58.98:8449; img-src 'self' blob:; media-src 'self' https://154.40.58.98:8449; object-src 'none'; base-uri 'self'">
 <title>听歌</title>
-<link rel="stylesheet" href="vendor/APlayer.min.css?v=1.10.1"><link rel="stylesheet" href="music-player.css?v=wyy1"><link rel="stylesheet" href="/music/music.css?v=groups2">
+<link rel="stylesheet" href="floating-lyrics.css?v=1"><link rel="stylesheet" href="vendor/APlayer.min.css?v=1.10.1"><link rel="stylesheet" href="music-player.css?v=wyy1"><link rel="stylesheet" href="/music/music.css?v=groups2">
 </head>
 <body class="music-page">
 <header class="music-header"><a href="/">← 主页</a><div><strong>听歌</strong><span>音乐库</span></div><span id="status" role="status">播放器加载中…</span></header>
@@ -15,9 +15,9 @@
 <aside class="station-rail"><div class="section-label">曲库 · 分类 / 电台</div><div id="stations" aria-label="分组与电台选择"></div><p id="library-selection" class="hint" role="status">可展开分类，选择其中的电台。</p></aside>
 <section class="player-column">
 <div class="now-card"><div class="now-art" aria-hidden="true">♪</div><div class="now-copy"><p class="section-label">当前播放</p><p id="current-track" class="current-track">播放列表为空</p><div id="aplayer" aria-label="APlayer 音频播放器"></div><div class="music-tools"><button id="sound" type="button" aria-pressed="false">开启声音</button><button id="next-track" type="button">下一首</button><label>模式 <select id="mode"><option value="sequential">顺序 · 播完停止</option><option value="random">随机 · 每轮不重复</option><option value="loop">列表循环</option><option value="single">单曲循环</option></select></label><button id="rebuild" type="button">重建队列</button></div></div></div>
-<details id="untimed-lyrics" hidden><summary>配套歌词（原文件没有时间轴，不伪造同步）</summary><pre id="untimed-lyrics-text"></pre></details><p id="audio-status" role="status" class="hint">播放器加载中…</p><div class="queue-card"><div class="queue-heading"><div><p class="section-label">接下来播放</p><h2>待播队列</h2></div><span id="queue-empty" class="queue-state hint">待播队列为空</span></div><ol id="queue" aria-label="待播队列"></ol><p class="hint">拖动或使用 ↑ ↓ 排序；移除只影响待播队列。</p></div>
+<div class="music-tools" id="lyrics"><button id="floating-toggle" type="button" aria-pressed="false">悬浮歌词</button><button id="lyrics-popup" type="button" aria-pressed="false">独立歌词窗 ↗</button></div><p id="floating-status" role="status">默认关闭 · 页内悬浮可拖动；独立浏览器窗口不保证系统置顶。</p><details id="untimed-lyrics" hidden><summary>配套歌词（原文件没有时间轴，不伪造同步）</summary><pre id="untimed-lyrics-text"></pre></details><p id="audio-status" role="status" class="hint">播放器加载中…</p><div class="queue-card"><div class="queue-heading"><div><p class="section-label">接下来播放</p><h2>待播队列</h2></div><span id="queue-empty" class="queue-state hint">待播队列为空</span></div><ol id="queue" aria-label="待播队列"></ol><p class="hint">拖动或使用 ↑ ↓ 排序；移除只影响待播队列。</p></div>
 <details class="diagnostics"><summary>小哑猫的wyy歌单 · 分类与歌词</summary><p>保留上传音频的原始曲名与艺人标签；中v、日v参考歌手声库与歌词语言，日v含 Project SEKAI。无法确认演唱声库的曲目保留待复核标记，不将制作人直接当作虚拟歌手。配套歌词使用 APlayer 原生时间轴同步；缺失时显示“无配套歌词”。</p><a href="wyy-import-audit.json" download>下载逐曲分类与歌词状态（JSON）</a></details><details class="diagnostics"><summary>曲名来源与待核实项目</summary><p>481 首 TFR 曲目：12 首已核实、90 首发行平台信息、111 首参考信息、142 首二级来源、83 首仅内嵌标签、42 首待查、1 首存在冲突。参考译名不等于官方中文名。</p><p><a href="music-name-audit.json" download>下载逐曲来源记录（JSON）</a></p></details><details class="diagnostics"><summary>音乐诊断与说明</summary><p id="music-diagnostics">等待播放状态…</p></details>
 </section></section></main>
 <script src="vendor/APlayer.min.js?v=1.10.1"></script><script src="music-player.js?v=wyy-lyrics-20261218"></script>
-<script src="/music/shell.js?v=groups2"></script>
+<script src="/music/floating-lyrics.js?v=1"></script><script src="/music/shell.js?v=groups2"></script>
 </body></html>
