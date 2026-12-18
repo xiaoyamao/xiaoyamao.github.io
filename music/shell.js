@@ -1,5 +1,10 @@
 /* Presentation bridge only: all playback and queue state belongs to liveMusic. */
 'use strict';
+// Retired room sessions must never reconnect; preserve all solo-player preferences.
+try { sessionStorage.removeItem('music-room-session'); } catch (_) {}
+if (/^#(?:room|music-room)=/.test(location.hash)) {
+ history.replaceState(null,'',location.pathname+location.search);
+}
 if(new URLSearchParams(location.search).has('embed'))document.body.classList.add('music-embed');
 let attempts=0;
 (function attach(){

@@ -58,7 +58,6 @@ try {
         return after;
     }
     function save() {
-        if(window.listenTogether?.active) return;
         try { localStorage.setItem(key, JSON.stringify({version:2,selected,order:nativeIds(),
             current:current(),mode,random:playbackOrder(),priority,volume:ap.audio.volume})); }
         catch (_) { status.textContent = '浏览器不允许保存设置；本次仍可播放'; }
@@ -165,7 +164,6 @@ try {
     // APlayer random + loop:none stops at its permutation boundary. Keep native Fisher-Yates
     // order/index logic and only intercept that terminal edge to start its next cycle.
     ap.audio.addEventListener('ended', e => {
-        if(window.listenTogether?.active && window.listenTogether.onEnded(e)) return;
         if (ap.options.order === 'random' && ap.options.loop === 'none' &&
             ap.randomOrder.indexOf(ap.list.index) === ap.randomOrder.length - 1) {
             e.stopImmediatePropagation();
@@ -206,7 +204,7 @@ try {
             if (priority === current()) priority = null;
             // A deselected former current is removed only AFTER upstream has switched away.
             membership(() => {
-                for (let i = ap.list.audios.length - 1; i >= 0 && !window.listenTogether?.active; i--)
+                for (let i = ap.list.audios.length - 1; i >= 0; i--)
                     if (ap.list.audios[i].id !== current() && !eligible().includes(ap.list.audios[i].id)) ap.list.remove(i);
             });
             draw(); save();
@@ -250,18 +248,7 @@ try {
         reconcile();
         $('#stations').dispatchEvent(new Event('change', {bubbles:true}));
     }
-    // Together adapter is a control-plane extension, never a second audio/queue engine.
-    function roomSnapshot() { return {trackId:current(),queueIDs:nativeIds(),mode,paused:ap.audio.paused,positionAtAnchor:ap.audio.currentTime || 0}; }
-    function roomInstall(state) {
-        const want=clean(state.queueIDs), keep=current();
-        if (JSON.stringify(nativeIds())!==JSON.stringify(want)) {
-            ap.pause(); ap.list.clear(); ap.list.add(want.map(audioOptions));
-        }
-        if(current()!==state.trackId) ap.list.switch(nativeIds().indexOf(state.trackId));
-        if(mode!==state.mode) applyMode(state.mode);
-        draw();
-    }
-    window.liveMusic = {ap,catalog,current,upcoming,edit,reconcile,selectStations,playbackOrder,roomSnapshot,roomInstall,engine:'APlayer 1.10.1 native List/player'};
+    window.liveMusic = {ap,catalog,current,upcoming,edit,reconcile,selectStations,playbackOrder,engine:'APlayer 1.10.1 native List/player'};
     window.dispatchEvent(new Event('live-music-ready'));
     window.addEventListener('pagehide', () => { save(); ap.pause(); });
 } catch (error) { status.textContent = '播放器加载失败：' + error.message; }
