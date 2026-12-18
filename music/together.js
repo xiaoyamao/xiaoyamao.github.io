@@ -64,6 +64,7 @@ let shareInvite=credentials?location.origin+'/music/#room='+encodeURIComponent(c
  if(msg.type==='ready'){
   role=msg.role;credentials.memberId=msg.memberId;sessionStorage.setItem('music-room-session',JSON.stringify({...credentials,share}));
   api.active=true;for(let i=0;i<5;i++)setTimeout(ping,i*100);controls();
+ }else if(msg.type==='clockProbe'){send({type:'clockEcho',id:msg.id});
  }else if(msg.type==='pong'){
   const start=pings.get(msg.id);if(start===undefined)return;pings.delete(msg.id);const end=performance.now(),rtt=end-start;
   samples.push({rtt,offset:msg.serverMonoMs-(start+end)/2});samples.sort((x,y)=>x.rtt-y.rtt);samples=samples.slice(0,5);
