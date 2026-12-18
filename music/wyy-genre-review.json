@@ -1,0 +1,1394 @@
+{
+  "scope": "仅原 wyy-5 其他/待分类 106 首；其他曲目、好玩的门楼与播放器均未修改。",
+  "method": "基于原文件标签、精确配套歌词、发行平台流派、作者/专辑资料进行导航编目；多流派选一个主要入口。source-metadata 是原歌词供应者的标注，并非全程无人声认证；电子采样曲优先电子，缺歌词从不视为纯音乐。medium 为分类参考，不声称所有版本已官方核实。",
+  "counts": {
+    "流行 / 人声": 24,
+    "电子 / 舞曲": 25,
+    "说唱 / Hip-Hop": 7,
+    "待分类": 3,
+    "摇滚 / 后朋克": 12,
+    "纯音乐": 17,
+    "中v": 2,
+    "民谣 / 世界音乐": 7,
+    "合唱 / 进行曲": 6,
+    "影视 / 游戏配乐": 2,
+    "其他虚拟歌手": 1
+  },
+  "rows": [
+    {
+      "id": "wyy-2ab29a081426a14cda8f140c38b591739e66c20e325929ee556c9d767c0a24a3",
+      "name": "Agony",
+      "artist": "Agony/overtonight",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "发行页面 Pop / Alternative & Indie 参考；原标签艺人名不一致，未修改署名，仅宽泛归入流行。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/agony-feat-overtonight-single/6785555296",
+        "https://www.qobuz.com/nz-en/album/agony-sixroons-featuring-overtonight/ycfsvgdeb5dy1"
+      ]
+    },
+    {
+      "id": "wyy-1b9568db24d5ae40bf925998f234f5b3c3a3c68ccd97636c6cee4615fcc2388f",
+      "name": "World's Smallest Violin",
+      "artist": "AJR",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/worlds-smallest-violin/1713833580"
+      ]
+    },
+    {
+      "id": "wyy-63bf8c21b15b1e946d748f6872deddb0b140998034cd86037ed6db3d66d9676b",
+      "name": "Bass Bomber (feat. R5on11c)",
+      "artist": "Alan Aztec/R5on11c",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/bass-bomber-feat-r5on11c/1548809913",
+        "https://music.apple.com/us/song/bass-bomber-feat-r5on11c/1548809914"
+      ]
+    },
+    {
+      "id": "wyy-b84f730aa409731b86d7013302594d5dab8454e5b72b27c0a23c1ff5a3610a4f",
+      "name": "Disco Panzer (feat. R5on11c)",
+      "artist": "Alan Aztec/R5on11c",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/au/album/disco-panzer-feat-r5on11c-single/1530094772",
+        "https://music.apple.com/gb/album/disco-panzer-feat-r5on11c-single/1530094772"
+      ]
+    },
+    {
+      "id": "wyy-e30f4582500eecfde6dbf44f6797a174bcb4ba36c1c6d874db7d9f32a3ff2071",
+      "name": "Deathbed",
+      "artist": "Alex Lenard",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rap",
+      "newStationName": "说唱 / Hip-Hop",
+      "evidence": "配套歌词逐句匹配 Powfu death bed 的说唱段；原作公开分类 Lo-fi hip hop / emo rap。版本署名保留，分类参考原作，不声称该版本已获官方认证。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://en.wikipedia.org/wiki/Death_Bed_(Coffee_for_Your_Head)"
+      ]
+    },
+    {
+      "id": "wyy-a5a7efb4abab6b59f938eb358b641d8ee516788094c0b3a1766db4ec17160cd3",
+      "name": "Shaba (feat. Rauf Faik)",
+      "artist": "Amir Marivan/Rauf Faik",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "合作艺人 Rauf & Faik 的发行平台介绍为 Russian pop / R&B；配套俄语演唱歌词。艺人级宽泛分类参考，非版本核验。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/playlist/rauf-faik-essentials/pl.ff28243d9d20411b9b181afb36c18575",
+        "https://music.apple.com/us/album/wild-flame-single/1795685846"
+      ]
+    },
+    {
+      "id": "wyy-4ecad51906bba7260f9a74c827b02168ab4c801bd088b32bcfb379c896f60e31",
+      "name": "I'm so Tired",
+      "artist": "Anesti Danelis",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/im-so-tired/1724818831",
+        "https://music.apple.com/us/artist/anesti-danelis/1454195541"
+      ]
+    },
+    {
+      "id": "wyy-bb3f6809f3f1e9a817486cf3292ec6df3aa29a033115546361c86ff17163cdf6",
+      "name": "Here With You",
+      "artist": "Asher Monroe",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/here-with-you-single/556695367",
+        "https://qobuz.com/us-en/album/here-with-you-asher-monroe/baow487be92yc"
+      ]
+    },
+    {
+      "id": "wyy-43c3425b97a9473e4d25b098fafd165e684095e7679d98930eabd59f08791dc9",
+      "name": "1-800",
+      "artist": "bbno$/Ironmouse",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "该单曲 Apple Music 标注 Pop；不因 bbno$ 的艺人身份一律归说唱。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/1-800-single/1820237628"
+      ]
+    },
+    {
+      "id": "wyy-6c9abaee5761f983c7f8e8708b8cf1840b7d57d6c7dc3dc0464aa19b704e3ad1",
+      "name": "Yesterday Once More",
+      "artist": "Carpenters",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/am/artist/carpenters/117982008"
+      ]
+    },
+    {
+      "id": "wyy-b5b554cb5f633c23136e28a6305cf1cfd85a86f82b800c7214ed9b45d12d39b2",
+      "name": "Stronger Than You",
+      "artist": "Chara Parody",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-5",
+      "newStationName": "待分类",
+      "evidence": "存在多个 Chara 同人改词版本；不能把检索到的 Kuraiinu 版本标签套给本文件，保留待分类。",
+      "confidence": "unresolved",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-d37faf359548a7f2dac5f9886fc5dab462300be8a680f0f8ae7930e69a72d25e",
+      "name": "matrix (bl studio loop)",
+      "artist": "chrmbchrmb",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/matrix-bl-studio-loop/6777502921",
+        "https://music.apple.com/us/album/matrix-bl-studio-loop-remixes-ep/6777502616"
+      ]
+    },
+    {
+      "id": "wyy-b26443103a4f84e9121d9df0eae4083c73eaf3778eda11d2e644e7fed33a338b",
+      "name": "Приятные Сны",
+      "artist": "corn wave",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "Last.fm 同曲 dream pop 标签及 Corn Wave 独立摇滚 / 后朋克艺人风格参考。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/artist/corn-wave/1524416572"
+      ]
+    },
+    {
+      "id": "wyy-8e7971b8a1b3c974e9fa12b0dc956620e6a9f43b8b4f58ae883cb5481f59bc11",
+      "name": "ねぇ、壊れタ人形ハ何処へ棄テらレるノ？",
+      "artist": "cosMo@暴走P",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "配套歌词明确标注纯音乐；RemyWiki 收录于 cosMo instrumental collection。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-66d002962449040c78d0337b49341f8adaa5f308c54ac4580415f17ef6b42b93",
+      "name": "Город",
+      "artist": "DAKOOKA",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/mn/artist/dakooka/819072846",
+        "https://music.apple.com/by/playlist/dakooka-essentials/pl.7951a85a91b74cdd8967811a82ddfd4a"
+      ]
+    },
+    {
+      "id": "wyy-69747a81ee1c8b11daabb1388607fd2fcd29518a178d3877011e7fa4c1119d7e",
+      "name": "NOVA",
+      "artist": "DELA",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-9473aebef23b9d79c4112672a411aaa1797d023c1f6002923b4b06f723c7448e",
+      "name": "Suck my...! (X Rated Club Edit)",
+      "artist": "Dickheadz",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://www.shazam.com/song/66023886/suck-my-x-rated-edit?tab=lyrics",
+        "https://www.shazam.com/artist/dickheadz/5434680"
+      ]
+    },
+    {
+      "id": "wyy-9424e41c87a7b082bc5fecbaf22df12a2d9346ec9eb063792ad6f0ee2c214524",
+      "name": "Flower Dance",
+      "artist": "DJ OKAWARI",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "配套歌词明确标注纯音乐；Last.fm 曲目说明 Instrumental / Jazzy Hip-Hop。含开场对白采样，纯音乐按无主唱主体分类，并不声称全程无人声。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-1031b24454db04373a531b41f703c5573354039280f1631afe25b72b066b7816",
+      "name": "Phonk Bachi Bachi",
+      "artist": "DJ TOPO/Mc Rd",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/za/album/phonk-bachi-bachi-single/6793417211",
+        "https://music.apple.com/am/album/phonk-bachi-bachi-feat-mc-rd-single/1705471938"
+      ]
+    },
+    {
+      "id": "wyy-1b90eb4139cd29bf37a9cb54e62f465e35f1397e1d9569be2bf1125358d38e7e",
+      "name": "Hotel California (2013 Remaster)",
+      "artist": "Eagles",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "BBC 曲目档案 Genre: Rock。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://www.bbc.co.uk/radio2/soldonsong/songlibrary/hotelcalifornia.shtml"
+      ]
+    },
+    {
+      "id": "wyy-5daf58bb89e24d7cfcde2612e0604d75fa1373300bafc75360de798ae66b5c9a",
+      "name": "Kamin",
+      "artist": "EMIN/JONY",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/%D0%BA%D0%B0%D0%BC%D0%B8%D0%BD-single/1570267724",
+        "https://www.qobuz.com/ie-en/album/kamin-emin-jony/u1l10dabeoxmc"
+      ]
+    },
+    {
+      "id": "wyy-0f483801f1fcf6d03a3943ff93968bd4fb4148d6601e7157ac3366414943f4ad",
+      "name": "時をかける神様",
+      "artist": "Foxtail-Grass Studio",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "作者官网专辑明确为インストゥルメンタルアレンジ，曲目2匹配；配套歌词标注纯音乐。",
+      "confidence": "source-metadata",
+      "sourceURLs": [
+        "https://f-g-s.net/solo/458"
+      ]
+    },
+    {
+      "id": "wyy-e9cc6fa5997a33a13d506e9c5d8a1748ace58fd9e4c18f1bda063d78e421253c",
+      "name": "Married Life (Music Box Version)",
+      "artist": "Henry William",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-8356afaf5e9156f9dd679e55a18e0f55cb99491be58f784582e157c48ae8a457",
+      "name": "My Way Kill（PHONK）",
+      "artist": "HiLXG",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "发行标题明确标识 PHONK；配套歌词虽标注纯音乐，但导航按电子风格优先，不宣称无采样。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/my-way-phonk-single/1770426089"
+      ]
+    },
+    {
+      "id": "wyy-6ef2d69d2494bc6a4be127edc8614b60f8535a60c94e6370fd949740b128fbff",
+      "name": "极夜城",
+      "artist": "iRaffy",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-0",
+      "newStationName": "中v",
+      "evidence": "发现原待分类为中文虚拟歌手曲；原作者系列链接指向极夜城，按原有中v维度纠正，不改既有中v曲目。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://www.bilibili.com/video/BV1us411L7U3"
+      ]
+    },
+    {
+      "id": "wyy-4ea4f5a88cbb5deb9f20456d2f608ad05b02fd8f79ae760d15e9f8de5eb6382c",
+      "name": "Shootout",
+      "artist": "Izzamuzzic/Julien Marchal",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "Apple 该版本标 Easy Listening；艺人官方 Audiomack Shootout 版本标 Electronic；配套歌词有重复人声，归电子参考而非纯音乐。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/shootout-single/1632559518",
+        "https://music.apple.com/au/album/shootout-sped-up-single/1632630952"
+      ]
+    },
+    {
+      "id": "wyy-6d76b0826ef2c2016931667f6149659ee4592b7ff7fcbbbe29f66df438848794",
+      "name": "Good Time (1:08)",
+      "artist": "Jagwar Twin",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "发行平台该单曲 Alternative；评论描述 upbeat dance / pop；采用宽泛流行人声，不因厂牌 Big Loud Rock 推定摇滚。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/au/album/good-time-1-08-single/1752584925",
+        "https://music.apple.com/us/album/good-time-1-08-single/1752584925"
+      ]
+    },
+    {
+      "id": "wyy-eccb11025b36ffb605c65c5bc4bc7e4ab57fca4226ca04dce0d7476f28b88076",
+      "name": "Happy Face",
+      "artist": "Jagwar Twin",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "Apple Music 同曲官方音乐视频分类 ROCK；单曲 Alternative。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/happy-face/1752579368?i=1752579375",
+        "https://music.apple.com/us/music-video/happy-face/1595873797"
+      ]
+    },
+    {
+      "id": "wyy-cf2ab2387301f843d81d570f74dd820c1d459284307d98cf4fc37c2a5153c622",
+      "name": "Grind Me Down (Jawster Remix)",
+      "artist": "Jawster/Lilianna Wilde",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/in/album/grind-me-down-jawster-remix-single/1501329224",
+        "https://music.apple.com/us/song/grind-me-down-jawster-remix/1501329225"
+      ]
+    },
+    {
+      "id": "wyy-eeed9b145532cd8051fbfff79174a7a7dbcadc3e7cf497687538c5898c2072ac",
+      "name": "World.Execute(me)",
+      "artist": "Jinja",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "Apple / Shazam 精确同曲 Jinja World.Execute(me) 标 Rock。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://www.shazam.com/song/1527973656/worldexecuteme",
+        "https://music.apple.com/us/artist/jinja/373454539"
+      ]
+    },
+    {
+      "id": "wyy-e485c998d303efe13a8c315718eaa2c172a581567b5429ca47f1e7b93ed04895",
+      "name": "Everyday Normal Guy 2",
+      "artist": "Jon lajoie",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rap",
+      "newStationName": "说唱 / Hip-Hop",
+      "evidence": "Jon Lajoie 官方同曲及专辑 Comedy hip-hop；无LRC不代表纯音乐。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://www.youtube.com/watch?v=GmG4X9PGOXs",
+        "https://en.wikipedia.org/wiki/You_Want_Some_of_This%3F"
+      ]
+    },
+    {
+      "id": "wyy-a205388c7c63bd03471d99a95d3637440b8d6de7277c55b1efbbc7ab90d30bbe",
+      "name": "Five Hundred Miles",
+      "artist": "Justin Timberlake/Carey Mulligan/Stark Sands",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-folk",
+      "newStationName": "民谣 / 世界音乐",
+      "evidence": "500 Miles 民谣原作与 Inside Llewyn Davis 同曲发行条目相互匹配。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/five-hundred-miles/712838722"
+      ]
+    },
+    {
+      "id": "wyy-307bf5794cc81a4c8c4b756e0298b5047495893476896a99dacd952e726b0806",
+      "name": "UWU",
+      "artist": "KEAN DYSSO",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "Apple 精确单曲 Dance；不将歌词库的纯音乐占位理解成绝无人声。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/uwu-single/1610642977"
+      ]
+    },
+    {
+      "id": "wyy-9e7da7ee2a4cbc93f3f471c80d32627d3d547f75c9bbbc8211f583e11e36587f",
+      "name": "We Cry Together",
+      "artist": "Kendrick Lamar/Taylour Paige",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rap",
+      "newStationName": "说唱 / Hip-Hop",
+      "evidence": "同曲公开资料 Jazz rap / spoken word；原专辑 Hip-Hop/Rap。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/we-cry-together/1626195227"
+      ]
+    },
+    {
+      "id": "wyy-d7d70d637579c0163b5839e107165f584a6f6f3d188f9ed3a4c27f1a40c66866",
+      "name": "Only In My Mind",
+      "artist": "Kenya Grace",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/ly/album/only-in-my-mind-single/1709758150",
+        "https://music.apple.com/in/album/only-in-my-mind-single/1709758150"
+      ]
+    },
+    {
+      "id": "wyy-52f9f0518ba190a2d501cc25b20c228c8ab6ba070da33b6d129d1b06214ad188",
+      "name": "Murder In My Mind",
+      "artist": "Kordhell（Mick Kenny）",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "Apple 精确单曲 Electronic；艺人介绍明确 phonk 与 Lil Slim 人声采样。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://music.apple.com/ky/artist/kordhell/1557035452",
+        "https://music.apple.com/us/album/murder-in-my-mind-single/1604262711"
+      ]
+    },
+    {
+      "id": "wyy-2d32c14341d94bc97ccc11c98034354f9ea4c28a5ae3bcad6a8bf33c5cd7576d",
+      "name": "jumping izzz not a crime>_<",
+      "artist": "Kubusiowy",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "Qobuz 精确作品 Experimental；配套歌词为反复切片采样。作为电子实验舞曲宽分类参考，非细分流派认证。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://www.qobuz.com/us-en/album/jumping-izzz-not-a-crime-kubusiowy/kg1t26wpw7yxc",
+        "https://music.apple.com/us/artist/kubusiowy/1609503135"
+      ]
+    },
+    {
+      "id": "wyy-ddf839f4bec9ea8686769dffdfd79080649cbaf13f357f51bf0771ba559dc77c",
+      "name": "scarlet",
+      "artist": "L1VET..",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-2349971407d7610e15952844b602fff968f3cc7502561bd6eb26376b14f583bf",
+      "name": "夏·烟火",
+      "artist": "LIKPIA",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-d62bab7a85d2e119844b3cb847a5e70988fd02f24f1cea4d092b7974d3804b91",
+      "name": "Open The Door (That's Not My Neighbor Song) (feat. DayumDahlia)",
+      "artist": "LongestSoloEver/DayumDahlia",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/open-the-door-thats-not-my-neighbor-song-feat-dayumdahlia/1740468523?i=1740468524",
+        "https://music.apple.com/us/song/open-the-door-thats-not-my-neighbor-song-feat-dayumdahlia/1740468524"
+      ]
+    },
+    {
+      "id": "wyy-b74a69f774fa1b04b0b19c036a62e050362b3f37d7561ed1d6f0bbc8f6faac23",
+      "name": "If We Ever Broke Up",
+      "artist": "Mae Stephens",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/nz/album/if-we-ever-broke-up/1669378794?i=1669378800"
+      ]
+    },
+    {
+      "id": "wyy-c800f5a6da09402e2cef4a4f791013b5c1c86c84b490a1117f2ed1a560ece6a8",
+      "name": "Mavra Korakia (Chorus)",
+      "artist": "Maria Dimitriadi/Afroditi Manou",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-choral",
+      "newStationName": "合唱 / 进行曲",
+      "evidence": "原文件合唱/乐团署名、历史歌曲专辑与配套完整演唱歌词；按合唱/进行曲编目。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/mavra-korakia-chorus/1291951406",
+        "https://music.apple.com/us/album/ta-antartika-tragoudia/1653167170"
+      ]
+    },
+    {
+      "id": "wyy-1c82957f61d1b784e3b2d34e36f6473a277b637edcde89ec094147bcce862d87",
+      "name": "Long Term",
+      "artist": "Merchant Ships",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "Merchant Ships 官方 Bandcamp 同专辑 Long Term；Discogs 同专辑 Rock / Emo / Screamo / Post-Hardcore。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://merchantshipsband.bandcamp.com/album/merchant-ships-i-want-to-remember",
+        "https://discogs.com/master/4203588-Merchant-Ships-Merchant-Ships-I-Want-To-Remember"
+      ]
+    },
+    {
+      "id": "wyy-60ab0ecc2e2d7e3b32a566eebb770a6f6e2be0fc642e39e5525b733e65e7ff77",
+      "name": "Take Me To Your Heart",
+      "artist": "Michael Learns To Rock",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "同曲公开条目 Pop rock / soft rock；Apple 的 Pop 标签亦可并存，导航选择软摇滚。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://music.apple.com/mm/album/take-me-to-your-heart-single/690654475"
+      ]
+    },
+    {
+      "id": "wyy-947e85566dcb87502d344bcb4e51ca59674cc1f65b1d4efd35cc63597291232b",
+      "name": "world.execute (me) ;",
+      "artist": "Mili",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "发行平台同曲/专辑 Electronic 参考；Mili 为真人演唱，不因其关联音游归虚拟歌手或纯音乐。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/world-execute-me/1158609134"
+      ]
+    },
+    {
+      "id": "wyy-b68b0e218564534085a3eaba194398960d4f2671c9a34d369a6d92b265f51ae1",
+      "name": "time machine (2024 Radio Edit)",
+      "artist": "mj apanay/aren park",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "同曲常规版发行 Pop 分类参考；2024 Radio Edit 保留原版本署名，未认证剪辑来源。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/time-machine-feat-aren-park/1733110516",
+        "https://music.apple.com/us/artist/mj-apanay/1472013528"
+      ]
+    },
+    {
+      "id": "wyy-6785381de6eee63d25f75b6400bc1c2ae031ecfdad40a14bc0f95919f51d7c9d",
+      "name": "time machine (feat. aren park)",
+      "artist": "mj apanay/aren park",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/time-machine-feat-aren-park/1733110516"
+      ]
+    },
+    {
+      "id": "wyy-0c12dbd88e1961a9b7a6509836239bb8207149b672a375354b93041448e87a3e",
+      "name": "Клетка",
+      "artist": "Molchat Doma",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "乐队官网 Etazhi 专辑明确 post-punk / new wave / synth-pop，曲目9。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://molchatdoma.com/music"
+      ]
+    },
+    {
+      "id": "wyy-683190a3255b8ba5ef9ecb648e17fa63375c1007c3679376d138543e59672f24",
+      "name": "Судно (Борис Рыжий)",
+      "artist": "Molchat Doma",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "乐队官网 Etazhi 专辑明确 post-punk / new wave / synth-pop，曲目7。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://molchatdoma.com/music"
+      ]
+    },
+    {
+      "id": "wyy-36b3032628d58e1bf747579edf8cb80932eb4bc85891f6bef555cd4ec3b01ac1",
+      "name": "Positif",
+      "artist": "Mr. Oizo",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/positif-ep/294933453"
+      ]
+    },
+    {
+      "id": "wyy-9f9ff97f300236e2a9f9d098b90b01994eb4101b21e95cdc89bc7393a907a01d",
+      "name": "BiBiC HEART",
+      "artist": "MYUKKE.",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "音游收录及 MYUKKE 发行作品参考；含英语演唱，暂按电子编曲宽分类参考，不声称纯音乐。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/bibic-heart/1583572531"
+      ]
+    },
+    {
+      "id": "wyy-ad2ed434898c9efc841cb7521423e4cc4a75e2cb28f0960dffbdf4bdc9712509",
+      "name": "†KRUSHDAFIGHT!†",
+      "artist": "N2UtheHartlocker",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "艺人 Audiomack 精确同曲 Genre Electronic；歌词库纯音乐占位与公开采样歌词冲突，电子优先。",
+      "confidence": "high",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-1f3c21ec802fa94e773beab8c80cdc759dea9b58cebef903ed5db77d59b25f84",
+      "name": "†TAKEDISKRUSH!†（嘉豪进行曲）",
+      "artist": "N2UtheHartlocker",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "同曲公开元数据 Phonk；电子大类参考，不依赖中文别名推断。",
+      "confidence": "medium",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-ac2d2845916907a8e0982f62eaa6448d32ffd346c1fea721841cced1ef632dc0",
+      "name": "Wellerman",
+      "artist": "Nathan Evans",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-folk",
+      "newStationName": "民谣 / 世界音乐",
+      "evidence": "发行标题 Wellerman (Sea Shanty)；按海员号子 / 民谣而非一律按平台 Pop。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/wellerman-sea-shanty/1550191440?i=1550191532",
+        "https://music.apple.com/us/album/wellerman-sea-shanty-single/1550191440"
+      ]
+    },
+    {
+      "id": "wyy-0aec7bcaf76ffad1870db891e19cfd0be3e0cc9ca2df3c0bef9c1b359aeb6b18",
+      "name": "Angel boring (feat. Aiobahn +81)",
+      "artist": "NEEDY GIRL OVERDOSE/Aiobahn +81",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-09010f4bd1fffa3346e65e8435f9be02e3b79ba2aae604e86cf3c2293e4d403a",
+      "name": "Life Letters",
+      "artist": "Never Get Used To People",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/life-letters-single/1497688908",
+        "https://music.apple.com/us/artist/1433999663"
+      ]
+    },
+    {
+      "id": "wyy-e41cec242c1aee5316f79dae57a9ecd9efb8a8bc85226e768060a36eb9ac7190",
+      "name": "Я знаю твой телефон, но никогда не позвоню",
+      "artist": "Nezboretsky",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-5",
+      "newStationName": "待分类",
+      "evidence": "检索可匹配曲名和艺人，但缺乏可靠版本流派，保留待分类。",
+      "confidence": "unresolved",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-3c7df88495edd68feb2b4421b1ecb9b47a196c2f967d9dce992e4e9523c4e9f3",
+      "name": "death bed",
+      "artist": "off/shox",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rap",
+      "newStationName": "说唱 / Hip-Hop",
+      "evidence": "配套歌词匹配 Powfu death bed 说唱原作；原作 Lo-fi hip hop / emo rap。仅编目参考，未认证 off/shox 版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://en.wikipedia.org/wiki/Death_Bed_(Coffee_for_Your_Head)"
+      ]
+    },
+    {
+      "id": "wyy-1e5a64439c1326613fb3525e384dd7688731b050ac76ad3eee520cc80515a4b3",
+      "name": "Sing mir deine Lieder",
+      "artist": "Oonagh",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-folk",
+      "newStationName": "民谣 / 世界音乐",
+      "evidence": "Discogs 同专辑 Folk / New Age / Schlager，多风格下按世界民谣宽分类。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/sing-mir-deine-lieder/1442569737",
+        "https://discogs.com/release/11171114-Oonagh-M%C3%A4rchen-Enden-Gut"
+      ]
+    },
+    {
+      "id": "wyy-b0e4bde15a9822bb48e316fc0f19e7daf2eda46c549d38dc2cf58c5840b5b867",
+      "name": "Der heimliche Aufmarsch",
+      "artist": "Orchester des Tanzensemblebles der DDR/Kiderchor des Deutschlandsenders/Rolf Lukowsky Orchester",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-choral",
+      "newStationName": "合唱 / 进行曲",
+      "evidence": "原文件合唱/乐团署名、历史歌曲专辑与配套完整演唱歌词；按合唱/进行曲编目。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://discogs.com/release/30820491-Various-Dank-Euch-Ihr-Sowjetsoldaten",
+        "https://discogs.com/release/4282376-Ernst-Busch-Roter-Oktober-Ernst-Busch-Singt"
+      ]
+    },
+    {
+      "id": "wyy-332c633af7c1b8d6b48fa3b6695896ab21f9f142d487e1a32a82dfe890d26491",
+      "name": "Cordeiro De Nanã",
+      "artist": "Os Tincoãs",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-folk",
+      "newStationName": "民谣 / 世界音乐",
+      "evidence": "Os Tincoãs 同专辑及同曲发行核对；按巴西民间/世界音乐参考，不改变曲名和署名。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/br/album/os-tinco%C3%A3s/1457739948",
+        "https://music.apple.com/us/song/cordeiro-de-nan%C3%A3/1457740082"
+      ]
+    },
+    {
+      "id": "wyy-75ae3d35510a98a82b46bd2093e1d12d3c0aaff97ecc53134d164a5715061cb5",
+      "name": "trainers",
+      "artist": "ptasinski/RJ Pasin",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-6c3bdabaa4873e19c3c2961d0eb6ed091cb32e2b6424107a037a595b45dff0bb",
+      "name": "all I want is you",
+      "artist": "Rebzyyx/hoshie star",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/all-i-want-is-you-feat-hoshie-star-single/1592032892"
+      ]
+    },
+    {
+      "id": "wyy-0853af555ac0824e883685dc09ad27939419114ffab9396b04bcdaa3a7156196",
+      "name": "please buy it for me daddy",
+      "artist": "Rory in early 20s",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/gb/album/please-buy-it-for-me-daddy-single/1603106762",
+        "https://music.apple.com/us/song/please-buy-it-for-me-daddy/1603106763"
+      ]
+    },
+    {
+      "id": "wyy-62cd8d4c57ec35f57399c308566458b5d808f75397ce198be6aaca7b1db6334c",
+      "name": "Heavenly Insomnia",
+      "artist": "RYKU808/SORROWSYMPH",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "Shazam 署名艺人 Electronic 参考；配套歌词明确标注人声已买版权 SPLICE，不能判为无人声。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://www.shazam.com/artist/ryku808/1893368434"
+      ]
+    },
+    {
+      "id": "wyy-889506d904f4ea58690665f8ef723c23118a6e26d9bb66ab452cee4d96a11563",
+      "name": "i have no friends",
+      "artist": "s0rrow",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/cd/album/i-have-no-friends-single/1880300617",
+        "https://music.apple.com/tm/album/i-have-no-friends-single/1880300617"
+      ]
+    },
+    {
+      "id": "wyy-178a729985776a7bd596155932f71488e161552402ff7917c2bbda4be2dd96f9",
+      "name": "Tale of The Shadow",
+      "artist": "Sail North",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/tale-of-the-shadow-single/1713171715",
+        "https://music.apple.com/us/album/tale-of-the-shadow-anniversary-deluxe-edition-ep/6810197565"
+      ]
+    },
+    {
+      "id": "wyy-0637d6577dfa65256fa494666484b6d6632943f9b36576ffbc55cedf0869e77b",
+      "name": "God-ish (Russian ver.)",
+      "artist": "Sati Akura",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "Shazam 精确俄语翻唱版 J-Pop（发行标签，不代表演唱语言）；归宽泛流行。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/god-ish-russian-ver/1649563486"
+      ]
+    },
+    {
+      "id": "wyy-1df2bd315e0e85c06d5034a7f552daaaf734ff48c621dc87ecb4e8974796c016",
+      "name": "phony (Russian ver.)",
+      "artist": "Sati Akura",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "MusicBrainz 精确俄语翻唱关系、原作流行歌曲；宽分类参考，不能归日语人声或合成歌声。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/phony-russian-version/1634400614",
+        "https://musicbrainz.org/medium/9fab91d6-7ec9-32b5-ae7d-1bf5961d868f"
+      ]
+    },
+    {
+      "id": "wyy-04b56c6c05a3116d787cb0ab75991975b15a4ed13c88d2719eb09466e60d8e93",
+      "name": "The Sound Of Silence",
+      "artist": "Simon & Garfunkel",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-folk",
+      "newStationName": "民谣 / 世界音乐",
+      "evidence": "Simon & Garfunkel 民谣/folk-rock 曲目；原文件非标准数字genre标签无效，不使用。采用民谣宽类，不断言录音为1966电声版。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/the-sound-of-silence/192480256?app=itunes&at=11ldj3&i=192480260&uo=4"
+      ]
+    },
+    {
+      "id": "wyy-c79bac693d5eca860cedaca54ff5565bcf9f75ff4f98cb13ccb806f69d6bdf1e",
+      "name": "byebye.wav",
+      "artist": "SXCREDMANE",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/gb/album/byebye-wav-single/1788146191",
+        "https://music.apple.com/us/album/byebye-wav-single/1788146191"
+      ]
+    },
+    {
+      "id": "wyy-606b00e740e6ef629587c241e1640c842e1834c7d7e645826e69f5cea52c4732",
+      "name": "Charlie's Inferno",
+      "artist": "That Handsome Devil",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "同曲 Hooktheory Rock / Experimental；Apple 专辑 Alternative，按另类摇滚参考。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/charlies-inferno/1773324736?i=1773324922"
+      ]
+    },
+    {
+      "id": "wyy-a93bfab400a97752e61f12abed6d645aeaa39e467cf399543295e6f286fdc1ee",
+      "name": "STAY",
+      "artist": "The Kid LAROI/Justin Bieber",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/stay/1574378620?i=1574378625"
+      ]
+    },
+    {
+      "id": "wyy-874a1609f8aed1d15082bfd022f974d6f680d39ec7ed2bf5d3292b5becb937bb",
+      "name": "Säkkijärven Polka",
+      "artist": "The Oulu Hotshots",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-folk",
+      "newStationName": "民谣 / 世界音乐",
+      "evidence": "Smithsonian Folkways Deep Polka 发行中的芬兰民间舞曲；配套歌词有芬兰语演唱，不是纯音乐。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/au/song/s%C3%A4kkij%C3%A4rven-polka/262670994",
+        "https://music.apple.com/gb/song/s%C3%A4kkij%C3%A4rven-polka/262670994"
+      ]
+    },
+    {
+      "id": "wyy-56bd596c9ddf426907be0ca98bc2096a87539c21dc19a2e8fe0b369291b4f2a8",
+      "name": "Unity",
+      "artist": "TheFatRat",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/unity-single/1732414649",
+        "https://music.apple.com/us/album/unity-10th-anniversary-compilation/1781224485"
+      ]
+    },
+    {
+      "id": "wyy-8191e1015bdac1921319af3493fddd800b2460c6b3f5c65124f6857efe96ccab",
+      "name": "AUTOMOTIVO BAYSIDE 2.0",
+      "artist": "TOKYOPHILE",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/automotivo-bayside-2-0/1740305883",
+        "https://music.apple.com/id/album/automotivo-bayside-2-0-single/1740305882"
+      ]
+    },
+    {
+      "id": "wyy-621d62fb42cb1209deefbf9ed0ece8bd255e9ac3b7016ee568ab432d1b9d65a0",
+      "name": "Red Flags (feat. Montaigne)",
+      "artist": "Tom Cardy/Montaigne",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/red-flags-feat-montaigne-single/1656551164",
+        "https://music.apple.com/us/song/red-flags-feat-montaigne/1656551167"
+      ]
+    },
+    {
+      "id": "wyy-898064c1c64a26622404030ae054adc185c0918c7e66988431214e22b2de8c7a",
+      "name": "self doubt (自我怀疑)",
+      "artist": "Venoflame",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "该曲 Shazam 标 Mandopop；仅凭英文歌词和艺人风格不强推说唱，归宽泛流行。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://www.shazam.com/es-es/song/6827804401/self-doubtprodrobin-cause"
+      ]
+    },
+    {
+      "id": "wyy-e30b6da1f99219573eca55e35f5d2f7af8fca803ad29fbc9704d945c0d5c5289",
+      "name": "shootout x say yes to heaven",
+      "artist": "Vusx",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-5",
+      "newStationName": "待分类",
+      "evidence": "检索结果为其他艺人的同名混剪，不能据此套用标签；保留待分类。",
+      "confidence": "unresolved",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-59267f12696dc0f760157b040079b5bc719f9f438362ee9a5eb3bb9ddfef59c3",
+      "name": "Haus Abendrot",
+      "artist": "Wilbert Eckart & Volksmusik Stars",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-soundtrack",
+      "newStationName": "影视 / 游戏配乐",
+      "evidence": "Genius 版本关系核对为 Wolfenstein Neumond 原声的德语改编，归游戏配乐，不以其他 remix 的标签推定摇滚。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/the-house-of-the-rising-sun-tregenza-remix/1474151608"
+      ]
+    },
+    {
+      "id": "wyy-a8ef8e01a5c146c130a034cf934160ad1c505a91d120df2b76af7cf8ecf63a60",
+      "name": "Everybody Dies In Their Nightmares",
+      "artist": "XXXTENTACION",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rap",
+      "newStationName": "说唱 / Hip-Hop",
+      "evidence": "精确专辑17由 Apple 标 Hip-Hop/Rap。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://music.apple.com/us/song/everybody-dies-in-their-nightmares/1274653480",
+        "https://music.apple.com/us/album/17/1274653476"
+      ]
+    },
+    {
+      "id": "wyy-0fb6c8b2453bc13fc274147f7aa555bf281911c8a92f96254177803739318a36",
+      "name": "Sad!",
+      "artist": "XXXTENTACION",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rap",
+      "newStationName": "说唱 / Hip-Hop",
+      "evidence": "同曲发行演奏者元数据标 Vocals, Rap；采用旋律说唱参考，非因歌手身份一概推断。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/sad/1359292515?i=1359293318",
+        "https://music.apple.com/us/song/sad/1474891709"
+      ]
+    },
+    {
+      "id": "wyy-ddeb04e05a7631bdb6d5aded0a4e36c2598487d78110543d97971bdf497700f4",
+      "name": "East of Eden",
+      "artist": "Zella Day",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/compass/1440628510"
+      ]
+    },
+    {
+      "id": "wyy-e20a0bd918662f927d013982bac2458383b218810443500bb0547924aae4f02f",
+      "name": "Dead Inside",
+      "artist": "АДЛИН",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "精确歌曲/专辑发行平台的流派标签作为宽分类参考；保留原文件署名和版本。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/sg/album/dead-inside-single/1590841366",
+        "https://music.apple.com/ng/album/dead-inside-single/1590841366"
+      ]
+    },
+    {
+      "id": "wyy-b79da04d43a73fb3d7227388276d4e1434173752d696b85b3322fdbf134817c1",
+      "name": "Снег",
+      "artist": "Александр Городницкий",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-folk",
+      "newStationName": "民谣 / 世界音乐",
+      "evidence": "谱库同曲与俄语作者民谣艺人背景；配套叙事歌词，宽分类参考。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/ru/artist/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80-%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BD%D0%B8%D1%86%D0%BA%D0%B8%D0%B9/584643881"
+      ]
+    },
+    {
+      "id": "wyy-e684d51ff60d4319894b4326fbfdb7e6f6c10058f095700c20819375f14e907c",
+      "name": "Двери Тамерлана",
+      "artist": "Мельница",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "同专辑 Зов крови 专业评论 Folk Rock，曲目3匹配。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://www.darkside.ru/album/8463/"
+      ]
+    },
+    {
+      "id": "wyy-1d9bd4a6de87bdf9a41e2139a465f7268eeae78443f20820867de5d270ab3126",
+      "name": "Интернационал",
+      "artist": "Оркестр Государственного академического Большого театра СССР/Геннадий Рождественский/Хор Государственного академического Большого театра СССР",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-choral",
+      "newStationName": "合唱 / 进行曲",
+      "evidence": "原文件合唱/乐团署名、历史歌曲专辑与配套完整演唱歌词；按合唱/进行曲编目。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://discogs.com/release/23237933-%D0%A1-%D0%9F%D1%80%D0%BE%D0%BA%D0%BE%D1%84%D1%8C%D0%B5%D0%B2-%D0%9E%D1%80%D0%BA%D0%B5%D1%81%D1%82%D1%80-%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B3%D0%BE-%D0%A2%D0%B5%D0%B0%D1%82%D1%80%D0%B0-%D0%A1%D0%A1%D0%A1%D0%A0-%D0%93%D0%B5%D0%BD%D0%BD%D0%B0%D0%B4%D0%B8%D0%B9-%D0%A0%D0%BE%D0%B6"
+      ]
+    },
+    {
+      "id": "wyy-49cc8e78e727ccdd09c826c9dc904318974e8c60aaa98ab557b1c48dade3fe4e",
+      "name": "Свободная Сибирь",
+      "artist": "Происшествие",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "专辑销售页引用作者自述 folk-rock / bard / rock，含同曲，采用专辑级摇滚参考。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://wyrgorod.ru/shop/details_2714.html"
+      ]
+    },
+    {
+      "id": "wyy-df8d8b2034d2f376f3c6227e89abe0bc07ea73c8acbaaacb27ebc88c400dedf5",
+      "name": "Японское порно",
+      "artist": "Ручной Рептилоид",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-pop",
+      "newStationName": "流行 / 人声",
+      "evidence": "Apple 原专辑 Funk；不强塞摇滚，单独放流行 / 人声宽类并在报告保留 Funk 标签。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/tr/song/%D1%8F%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B5-%D0%BF%D0%BE%D1%80%D0%BD%D0%BE-%D0%BE%D1%80%D0%B8%D0%B3%D0%B8%D0%BD%D0%B0%D0%BB/1685507197?l=tr"
+      ]
+    },
+    {
+      "id": "wyy-af7bb5ddee98bf8e15ec3d3bafa8784bc8d2bbc8f0a8518823d9220de8c6ea69",
+      "name": "Юнкеров Николаевского Кавалерийского Училища",
+      "artist": "Хор бессердечных бойцов",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-choral",
+      "newStationName": "合唱 / 进行曲",
+      "evidence": "配套歌词匹配 Николаевского кавалерийского училища 传统军校歌曲；合唱署名，归合唱/进行曲。",
+      "confidence": "medium",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-25e1ad7b35fa886c892dae9e672e7bbe9f068ed2082ea2dc1504bb9f269933b2",
+      "name": "Гипербореи",
+      "artist": "Чернозём и Звёзды",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rock",
+      "newStationName": "摇滚 / 后朋克",
+      "evidence": "同艺人发行平台 Rock 分类与同曲身份核对，艺人级参考，非单曲已认证。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/%D0%B4%D1%83%D0%BC%D0%B5%D1%80-%D0%BF%D0%B0%D0%BD%D0%BA-ep/1886787932",
+        "https://music.apple.com/us/album/1-%D0%BC%D0%B0%D1%8F-1990-single/1882775456"
+      ]
+    },
+    {
+      "id": "wyy-17ec6216f5665eadeb17574023c4224ad5bf620d1f765f68a10eea2f853ef05e",
+      "name": "カチューシャ Sung by カチューシャ&ノンナ",
+      "artist": "上坂すみれ/金元寿子",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-choral",
+      "newStationName": "合唱 / 进行曲",
+      "evidence": "同版本 Girls und Panzer OST 曲目及俄语歌词 Katyusha；归合唱/进行曲，不按日文歌名判日语歌曲。",
+      "confidence": "medium",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-5fa986f4e0c03af88411b7fe02b55f815ca2e31778193b52fd8ee50ac33f3bff",
+      "name": "Полюшко-поле",
+      "artist": "俄罗斯军队模范亚历山德罗夫红旗歌舞团",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-choral",
+      "newStationName": "合唱 / 进行曲",
+      "evidence": "Apple Classical 艺人明确 Military Choir；同曲与 Red Army Choir 专辑及合唱歌词。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/ru/artist/%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%B0%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8C-%D0%BF%D0%B5%D1%81%D0%BD%D0%B8-%D0%B8-%D0%BF%D0%BB%D1%8F%D1%81%D0%BA%D0%B8-%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9-%D0%B0%D1%80%D0%BC%D0%B8%D0%B8/101723031"
+      ]
+    },
+    {
+      "id": "wyy-a3dee891514312a5907db0d999294940b467adc93a4958c58f36d6c84d40b3a6",
+      "name": "letter",
+      "artist": "冰心",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-9564ec0547396a9f06078ddf3c63e97fbc7a83d8ec3bea255a0da00efb1b8a2f",
+      "name": "十重告别",
+      "artist": "双狐座",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-0",
+      "newStationName": "中v",
+      "evidence": "VCPedia 与萌娘百科确认双狐座 / 洛天依 / 言和 / 乐正绫 DiffSinger 中文演唱，纠正原待分类到中v。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://vcpedia.cn/十重告别"
+      ]
+    },
+    {
+      "id": "wyy-2e62525038984211def37b6735a3ec738c114374d0d209d9c41f10319435dffe",
+      "name": "Merry Christmas Mr. Lawrence",
+      "artist": "坂本龍一",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-cf0cd07a483a661020ff4601a2c9261e8d7a8cec995c90a34f55710dfdbc6dc9",
+      "name": "No Bet, No Life",
+      "artist": "塞壬唱片-MSR/N2V",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-soundtrack",
+      "newStationName": "影视 / 游戏配乐",
+      "evidence": "Apple / Qobuz 精确作品 Soundtrack / Film Soundtracks；没有歌词不足以判定纯音乐，保守归配乐。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://music.apple.com/us/album/%E7%88%AD%E9%8B%92%E9%A0%BB%E9%81%93-%E9%9D%92%E8%8D%89%E5%9F%8E-no-bet-no-life-original-soundtrack-single/1850403018",
+        "https://www.qobuz.com/dk-en/album/-no-bet-no-life-original-soundtrack-msr-n2v/q3f6j35z60pja"
+      ]
+    },
+    {
+      "id": "wyy-63371cbbd41196ae9768c08bb959b1799a05bf2d7309b2d8099bedcde05a3200",
+      "name": "羽根",
+      "artist": "折戸伸治",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-2d57f8d83515992e3b067e64982316e4a3b55a0b1c0b9126a12d1fe6613c7a21",
+      "name": "Prefabricated love",
+      "artist": "时眠shimiana",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-10f09d6c4278661d52e7f6b4853eacaac4f630902accf3a99f09edcbd337854a",
+      "name": "开往春天的地铁 (0.9x)",
+      "artist": "昱",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-7137f4b6abbc41dc67ff38f9f9be2ba321c087448727e23ec59fa9f639e21763",
+      "name": "Bloom of Youth",
+      "artist": "清水淳一/Key Sounds Label",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-7a3bd5046b30de6cb29c45f5c5f1a61c0c847e1ef543e7d83e43988a56cf7c91",
+      "name": "三年幻想郷",
+      "artist": "神乃木製作所",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-7e06d76462918f7cc4a3ba483cb5ac413970a979ed0450b3b510fdd5fc24c3e1",
+      "name": "Irreplaceable",
+      "artist": "茶理理/三无Marblue/小缘/Hanser/勺Shaun",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-electronic",
+      "newStationName": "电子 / 舞曲",
+      "evidence": "原发布人员表真人演唱+rap；公开报道明确电子音乐+Rap，以电子导航，不改原署名。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "http://news.yxrb.net/2024/0206/3640.html"
+      ]
+    },
+    {
+      "id": "wyy-cce4ca66161f301a89dd4c77d4f2cec8fcbdf438959a2879d761d9af63ca947e",
+      "name": "花间游",
+      "artist": "逆时针向/忘乡",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-instrumental",
+      "newStationName": "纯音乐",
+      "evidence": "原ZIP精确配套歌词明确标注「纯音乐，请欣赏」；结合原文件专辑/作曲标签。来源元数据级分类，非逐秒无人声检测。",
+      "confidence": "source-metadata",
+      "sourceURLs": []
+    },
+    {
+      "id": "wyy-b6302e2f11c139668ecbba136a39246dc924ffa72fa4c8ec1a56a0cd9c8bd990",
+      "name": "【重返未来1999原创曲】Orange Killer柑橘杀手",
+      "artist": "雯梓",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-2",
+      "newStationName": "其他虚拟歌手",
+      "evidence": "Voca Wiki 明确铃爱莉 Synthesizer V 英语演唱；纠正原待分类到其他虚拟歌手。",
+      "confidence": "high",
+      "sourceURLs": [
+        "https://voca.wiki/柑橘杀手"
+      ]
+    },
+    {
+      "id": "wyy-2d059ec70ea858f084f414802d3831948ed1da8330b3e62bba65c447f2fc45ab",
+      "name": "OverThink",
+      "artist": "饭卡",
+      "oldStation": "wyy-5",
+      "newStation": "wyy-rap",
+      "newStationName": "说唱 / Hip-Hop",
+      "evidence": "公开歌曲介绍明确说唱Rap，配套歌词与饭卡中文版相符。",
+      "confidence": "medium",
+      "sourceURLs": [
+        "https://mzh.moegirl.org.cn/OverThink"
+      ]
+    }
+  ]
+}
