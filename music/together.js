@@ -41,7 +41,7 @@ let shareInvite=credentials?location.origin+'/music/#room='+encodeURIComponent(c
    ap.seek(Math.min(t,Number.isFinite(a.duration)?Math.max(0,a.duration-.02):t));lastSeek=performance.now();
   }
   a.preservesPitch=true;
-  a.playbackRate=!state.paused&&Math.abs(drift)>.15?Math.max(.98,Math.min(1.02,1+drift*.02)):1;
+  a.playbackRate=!state.paused&&Math.abs(drift)>.15?Math.max(.98,Math.min(1.02,1+drift*.1)):1;
   if(state.paused){if(!a.paused)ap.pause();}
   else if(a.paused&&!blocked)a.play().catch(()=>{blocked=true;controls();report('需要点击“点击加入并开始收听”允许声音');});
  });
