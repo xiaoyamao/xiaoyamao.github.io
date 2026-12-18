@@ -10,7 +10,7 @@ let shareInvite=credentials?location.origin+'/music/#room='+encodeURIComponent(c
  function attach(){
  const music=window.liveMusic;if(!music){setTimeout(attach,50);return;}
  const ap=music.ap,a=ap.audio,$=s=>document.querySelector(s);
- const panel=document.createElement('details');panel.className='diagnostics';panel.id='together-panel';
+ const panel=document.createElement('details');panel.className='together-room';panel.id='together-panel';
  panel.innerHTML='<summary>一起听</summary><p>双人权限平等；多人房由房主控制。邀请链接持有者可加入，请私下分享。</p><div class="music-tools"><select id="room-type" aria-label="房间类型"><option value="pair">双人一起听</option><option value="group">多人房 · 房主控制</option></select><button id="room-create">创建一起听</button><button id="room-join" hidden>点击加入并开始收听</button><button id="room-share" hidden>复制邀请链接</button><button id="room-leave" hidden>退出一起听</button><button id="room-close" hidden>结束一起听</button></div><input id="room-invite" aria-label="邀请链接（复制失败时手动复制）" readonly hidden><p id="room-status" role="status">独自收听 · 不自动播放</p>';
  $('.now-card').after(panel);
  let ws=null,state=null,role=null,solo=null,offset=0,samples=[],pings=new Map(),timer=null,suppress=false,leaving=false,reconnect=null,commitTimer=null,lastSeek=0,share=shareInvite,pending=false,blocked=false,blockedDisconnects=0;
