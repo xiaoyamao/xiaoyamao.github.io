@@ -32,20 +32,11 @@ try {
     let ids = clean(saved?.order || eligible()).filter(id => eligible().includes(id) || id === saved?.current);
     // v1's removed/seen-forever policy is intentionally not carried into a new native playlist.
     if (migrated) ids = clean([...ids, ...eligible()]);
-    // Load supplied text once; inline native LRC avoids asynchronous stale-index races
-    // when stations edit the native playlist. APlayer remains the timed-lyric engine.
-    const lyricController = new AbortController();
-    const lyricTimeout = setTimeout(() => lyricController.abort(), 15000);
-    let lyricText;
-    try {
-        const lyricResponse = await fetch(new URL('music-lyrics.json?v=wyy1', base), {cache:'no-cache', signal:lyricController.signal});
-        if (!lyricResponse.ok) throw Error('歌词库加载失败');
-        lyricText = await lyricResponse.json();
-    } finally { clearTimeout(lyricTimeout); }
+    // Full metadata, never a bulk lyric/audio fetch. LRC is installed by stable ID on demand.
     const htmlText = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     const audioOptions = id => ({...tracks.get(id), name:htmlText(tracks.get(id).name),
         artist:htmlText(tracks.get(id).artist || ''),
-        lrc:lyricText[id] || '[00:00.00]无配套歌词'});
+        cover:'', pic:'', lrc:'[00:00.00]点击播放后加载当前歌词'});
     const ap = new APlayer({container:$('#aplayer'), autoplay:false, theme:'#89d5bf',
         volume:Number.isFinite(saved?.volume) ? saved.volume : .8, preload:'none',
         loop:'none', order:'list', lrcType:1, listFolded:true, storageName:'live-aplayer-v2', audio:ids.map(audioOptions)});
@@ -202,11 +193,9 @@ try {
     ap.audio.addEventListener('error', e => {
         e.stopImmediatePropagation();
         const id = current(); if (!id || switching) return;
-        failed.add(id);
-        membership(() => ap.list.remove(nativeIds().indexOf(id)));
-        if (ap.list.audios.length) { status.textContent = '音频加载失败，跳过：' + tracks.get(id).name; ap.play(); }
-        else { ap.pause(); status.textContent = '音频不可用，已停止；可重建列表重试'; }
-        draw(); save();
+        failed.add(id); ap.pause();
+        status.textContent = '当前音频加载失败，已停止；点击“重试当前”重试，不自动下载其他歌曲';
+        $('#retry-current').hidden = false;
     }, true);
     ap.on('listswitch', () => {
         switching = true;
