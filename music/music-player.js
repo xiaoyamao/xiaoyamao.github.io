@@ -32,10 +32,23 @@ try {
     let ids = clean(saved?.order || eligible()).filter(id => eligible().includes(id) || id === saved?.current);
     // v1's removed/seen-forever policy is intentionally not carried into a new native playlist.
     if (migrated) ids = clean([...ids, ...eligible()]);
-    const audioOptions = id => ({...tracks.get(id)});
+    // Load supplied text once; inline native LRC avoids asynchronous stale-index races
+    // when stations edit the native playlist. APlayer remains the timed-lyric engine.
+    const lyricController = new AbortController();
+    const lyricTimeout = setTimeout(() => lyricController.abort(), 15000);
+    let lyricText;
+    try {
+        const lyricResponse = await fetch(new URL('music-lyrics.json?v=wyy1', base), {cache:'no-cache', signal:lyricController.signal});
+        if (!lyricResponse.ok) throw Error('歌词库加载失败');
+        lyricText = await lyricResponse.json();
+    } finally { clearTimeout(lyricTimeout); }
+    const htmlText = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const audioOptions = id => ({...tracks.get(id), name:htmlText(tracks.get(id).name),
+        artist:htmlText(tracks.get(id).artist || ''),
+        lrc:lyricText[id] || '[00:00.00]无配套歌词'});
     const ap = new APlayer({container:$('#aplayer'), autoplay:false, theme:'#89d5bf',
         volume:Number.isFinite(saved?.volume) ? saved.volume : .8, preload:'none',
-        loop:'none', order:'list', listFolded:true, storageName:'live-aplayer-v2', audio:ids.map(audioOptions)});
+        loop:'none', order:'list', lrcType:1, listFolded:true, storageName:'live-aplayer-v2', audio:ids.map(audioOptions)});
     ap.audio.id = 'background-music'; ap.audio.setAttribute('playsinline','');
     ap.audio.crossOrigin = 'anonymous'; ap.audio.hidden = true; $('#aplayer').append(ap.audio);
     const current = () => ap.list.audios[ap.list.index]?.id || null;
@@ -125,6 +138,9 @@ try {
     }
     const el = (tag, text) => { const node = document.createElement(tag); if (text !== undefined) node.textContent = text; return node; };
     function draw() {
+        const untimed = tracks.get(current())?.untimedLyrics;
+        $('#untimed-lyrics').hidden = !untimed;
+        $('#untimed-lyrics-text').textContent = untimed || '';
         $('#mode').value = mode; $('#queue').replaceChildren();
         upcoming().forEach((id, index) => {
             const li = el('li'); li.draggable = true; li.dataset.track = id;
