@@ -241,7 +241,14 @@ try {
     if (saved?.current && nativeIds().includes(saved.current)) ap.list.switch(nativeIds().indexOf(saved.current));
     applyMode(mode,true); ap.pause(); draw();
     status.textContent = migrated ? '已迁移电台/顺序/当前歌曲；旧版隐藏移除与已播记录已重置 · 点击开启声音' : '默认关闭 · 点击开启声音';
-    window.liveMusic = {ap,catalog,current,upcoming,edit,reconcile,playbackOrder,engine:'APlayer 1.10.1 native List/player'};
+    function selectStations(stationIds, checked) {
+        for (const input of document.querySelectorAll('[data-station]'))
+            if (stationIds.includes(input.dataset.station)) input.checked = checked;
+        selected = [...document.querySelectorAll('[data-station]:checked')].map(x => x.dataset.station);
+        reconcile();
+        $('#stations').dispatchEvent(new Event('change', {bubbles:true}));
+    }
+    window.liveMusic = {ap,catalog,current,upcoming,edit,reconcile,selectStations,playbackOrder,engine:'APlayer 1.10.1 native List/player'};
     window.dispatchEvent(new Event('live-music-ready'));
     window.addEventListener('pagehide', () => { save(); ap.pause(); });
 } catch (error) { status.textContent = '播放器加载失败：' + error.message; }
