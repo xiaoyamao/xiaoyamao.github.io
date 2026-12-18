@@ -85,11 +85,12 @@ let shareInvite=credentials?location.origin+'/music/#room='+encodeURIComponent(c
  function commit(){
  if(!api.active||!api.canControl||!state)return;
  intentUntil=performance.now()+300;
+ const baseRevision=state.revision;
  clearTimeout(commitTimer);commitTimer=setTimeout(()=>{
   if(pending||!state)return;
   const local=music.roomSnapshot();
   // Present state is a user intent; server projects it onto a future shared anchor.
-  pending=true;send({type:'command',commandId:crypto.randomUUID(),revision:state.revision,state:local});
+  pending=true;send({type:'command',commandId:crypto.randomUUID(),revision:baseRevision,state:local});
  },80);
  }
  // Capture user intent, not media feedback (seeks/rate correction/canplay never rebroadcast).
