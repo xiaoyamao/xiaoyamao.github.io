@@ -23,9 +23,9 @@ let attempts=0;
  }
  const selectionStatus=document.querySelector('#library-selection');
  function updateSelection(){
-  selectionStatus.textContent='已选择 '+stationRoot.querySelectorAll('input:checked').length+' 个电台 · 选择会更新待播队列';
+  selectionStatus.textContent='已选 '+music.selectedTrackIds().length+' 首 · 电台可部分选择';
   for(const group of stationRoot.querySelectorAll('.library-category')){
-   const inputs=[...group.querySelectorAll('input')],checked=inputs.filter(x=>x.checked).length,all=inputs.length>0&&checked===inputs.length;
+   const inputs=[...group.querySelectorAll('input')],checked=inputs.filter(x=>x.checked).length,all=inputs.length>0&&checked===inputs.length&&!inputs.some(x=>x.indeterminate);
    group.querySelector('summary>span').textContent=inputs.length+' 个电台 · 已选 '+checked;
    const button=group.querySelector('.category-select-all');button.textContent=all?'取消全选':'全选';button.disabled=!inputs.length;button.setAttribute('aria-label',group.querySelector('strong').textContent+'：'+button.textContent);button.setAttribute('aria-pressed',String(all));
   }

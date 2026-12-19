@@ -1,4 +1,9 @@
-# APlayer 1.10.1 provenance and adapter boundary
+## Current fixed-order selection contract
+- Random sorting is one explicit action. `List.add([])` generates the unmodified upstream Fisher–Yates `randomOrder`; the adapter materializes only the pending canonical IDs into the real native list and immediately uses `order:list`. Current audio is retained. Next, natural end, edits, selection changes and reload never reshuffle. The old endless random-boundary handler is removed. Native order-toggle icon is hidden to avoid a competing shuffle switch.
+- `random` mode now means one generated fixed list then stop; the separate “随机排序一次” button works with sequential/list-loop/single-loop too. New selections append; removed queue items stay removed until explicitly reselected/played or rebuilt. Queue order is the sole native playlist, not a parallel traversal engine.
+- `live-music-v2` key is retained with schema version3; saved station union migrates to canonical selectedTracks, while saved exact order/current/volume remain and reload stays paused. v2 random permutation migrates once into native list. Station checkboxes derive checked/indeterminate from selectedTracks. Search uses local NFKC/case-folded title/artist/group/station tokens; filtering does not modify selection, queue or fetch media.
+
+# APlayer 1.10.1 provenance and adapter boundary (historical details below overridden above)
 
 - Upstream: https://github.com/DIYgod/APlayer/tree/dc31d7d9c7e5ac4e3d25461e4262610923d6abda (`v1.10.1`, 2024-02-24; MIT).
 - The repository's release asset `dist/APlayer.min.js` has SHA256 `e98ec22436a5b6878d824f997ed8020fd8cb8261afe31294a3c9d0d07800c15a`; this exactly matches the already-vendored `vendor/APlayer.min.js`. It remains byte-for-byte upstream.

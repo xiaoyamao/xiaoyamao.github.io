@@ -43,7 +43,7 @@ function attach(){
   }
  }
  // Capture edits before native list/station handlers: obsolete speculative requests cannot win.
- for(const root of [$('#stations'),$('#queue'),$('#mode'),$('#rebuild'),$('#next-track'),ap.container])root.addEventListener('click',cancel,true);
+ for(const root of [$('#stations'),$('#queue'),$('#mode'),$('#rebuild'),$('#next-track'),$('#shuffle-queue'),$('#track-results'),ap.container].filter(Boolean))root.addEventListener('click',cancel,true);
  $('#mode').addEventListener('change',cancel,true);
  ap.on('listswitch',()=>{cancel();lyricAbort?.abort();serial++;lyricId=null;clearParsed();queueMicrotask(()=>{if(!a.paused)lyrics();else lh.textContent='播放后仅加载当前歌词';update();});});
  ap.on('play',()=>{lyrics();update();});ap.on('pause',()=>{cancel();update();});

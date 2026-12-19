@@ -27,7 +27,8 @@ try {
     } catch (_) {}
     const clean = ids => [...new Set(Array.isArray(ids) ? ids : [])].filter(id => tracks.has(id));
     let selected = (saved?.selected || catalog.defaultStations).filter(id => stations.some(s => s.id === id));
-    const eligible = () => clean(selected.flatMap(id => stations.find(s => s.id === id)?.tracks || []));
+    let selectedTracks = new Set(clean(saved?.selectedTracks || selected.flatMap(id => stations.find(s => s.id === id)?.tracks || [])));
+    const eligible = () => [...selectedTracks];
     let mode = ['sequential','random','loop','single'].includes(saved?.mode) ? saved.mode : 'sequential';
     let ids = clean(saved?.order || eligible()).filter(id => eligible().includes(id) || id === saved?.current);
     // v1's removed/seen-forever policy is intentionally not carried into a new native playlist.
@@ -58,7 +59,7 @@ try {
         return after;
     }
     function save() {
-        try { localStorage.setItem(key, JSON.stringify({version:2,selected,order:nativeIds(),
+        try { localStorage.setItem(key, JSON.stringify({version:3,selected,selectedTracks:[...selectedTracks],order:nativeIds(),
             current:current(),mode,random:playbackOrder(),priority,volume:ap.audio.volume})); }
         catch (_) { status.textContent = '浏览器不允许保存设置；本次仍可播放'; }
     }
@@ -74,19 +75,19 @@ try {
     }
     function applyMode(value, restoreRandom = false) {
         mode = value;
-        ap.options.order = mode === 'random' ? 'random' : 'list';
+        ap.options.order = 'list';
         ap.options.loop = ({sequential:'none',random:'none',loop:'all',single:'one'})[mode];
-        if (mode === 'random') {
-            if (restoreRandom && saved?.random) {
-                const order = clean(saved.random).filter(id => nativeIds().includes(id));
-                ap.randomOrder = clean([...order, ...nativeIds()]).map(id => nativeIds().indexOf(id));
-            } else {
-                // list.add already supplied upstream's random permutation; rotate to begin this round at current.
-                const at = ap.randomOrder.indexOf(ap.list.index);
-                ap.randomOrder = ap.randomOrder.slice(at).concat(ap.randomOrder.slice(0, at));
-            }
-        }
+        if(mode==='random' && restoreRandom && saved?.version!==3 && saved?.random) setUpcoming(clean(saved.random).filter(id=>id!==current()));
         draw(); save();
+    }
+    function shuffleQueue() {
+        // Upstream List.add([]) generates Fisher–Yates; materialize once, never on next.
+        const remaining=new Set(upcoming());
+        ap.list.add([]);
+        const generated=ap.randomOrder.map(i=>ap.list.audios[i]?.id).filter(id=>remaining.has(id));
+        priority=null;ap.options.order='list';setUpcoming(generated);
+        membership(()=>{for(let i=ap.list.audios.length-1;i>=0;i--)if(ap.list.audios[i].id!==current()&&!remaining.has(ap.list.audios[i].id))ap.list.remove(i);});
+        draw();save();
     }
     // Public API only: retain current media and completed prefix, replace editable suffix.
     // Cyclic modes rotate at current first; random mode edits the native permutation, not audio sources.
@@ -95,7 +96,7 @@ try {
             const all = nativeIds(), now = clean([current(), ...order, ...playbackOrder()]);
             ap.randomOrder = now.map(id => all.indexOf(id));
         } else {
-            const ids = clean([current(), ...order, ...nativeIds()]).filter(Boolean);
+            const ids = clean([current(), ...order]).filter(Boolean);
             const currentId = current();
             membership(() => {
                 for (let i = ap.list.audios.length - 1; i >= 0; i--)
@@ -150,31 +151,19 @@ try {
         $('#current-track').textContent = current() ? '当前：' + tracks.get(current()).name +
             (mode === 'single' && !priority ? '（自然结束重复；手动下一首按下列顺序）' : '') : '播放列表为空';
     }
+    let previousEligible=new Set(eligible());
     function reconcile(rebuild = false) {
         const allowed = eligible(), keep = current();
         membership(() => {
             for (let i = ap.list.audios.length - 1; i >= 0; i--)
                 if (ap.list.audios[i].id !== keep && (rebuild || !allowed.includes(ap.list.audios[i].id))) ap.list.remove(i);
-            const additions = allowed.filter(id => !nativeIds().includes(id));
+            const additions = allowed.filter(id => !nativeIds().includes(id) && (rebuild || !previousEligible.has(id)));
             if (additions.length) ap.list.add(additions.map(audioOptions));
         });
+        previousEligible=new Set(allowed);
         if (priority && !upcoming().includes(priority)) priority = null;
         draw(); save();
     }
-    // APlayer random + loop:none stops at its permutation boundary. Keep native Fisher-Yates
-    // order/index logic and only intercept that terminal edge to start its next cycle.
-    ap.audio.addEventListener('ended', e => {
-        if (ap.options.order === 'random' && ap.options.loop === 'none' &&
-            ap.randomOrder.indexOf(ap.list.index) === ap.randomOrder.length - 1) {
-            e.stopImmediatePropagation();
-            // Reuse upstream List.add's own Fisher–Yates permutation (empty add changes no tracks),
-            // then rotate that native permutation so the just-finished track is first.
-            ap.list.add([]);
-            const at = ap.randomOrder.indexOf(ap.list.index);
-            ap.randomOrder = ap.randomOrder.slice(at).concat(ap.randomOrder.slice(0, at));
-            ap.skipForward(); ap.play(); draw(); save();
-        }
-    }, true);
     // Capture only the integration exceptions. Ordinary ended events flow UNCHANGED into
     // upstream player.bindEvents -> list.switch / skipForward / nextIndex, including single repeat.
     ap.audio.addEventListener('ended', e => {
@@ -226,14 +215,15 @@ try {
     };
     $('#next-track').onclick = () => { failed.clear(); priority = null; if (current()) { ap.skipForward(); ap.play(); } };
     $('#rebuild').onclick = () => { failed.clear(); priority = null; reconcile(true); status.textContent = '已从所选电台重建播放列表'; };
-    $('#mode').onchange = e => applyMode(e.target.value);
+    $('#mode').onchange = e => { applyMode(e.target.value); if(e.target.value==='random')shuffleQueue(); };
+    $('#shuffle-queue').onclick = shuffleQueue;
     for (const group of catalog.groups) {
         const field = el('fieldset'), legend = el('legend',group.name); field.append(legend);
         if (!group.stations.length) field.append(el('span',group.status || '待导入'));
         for (const station of group.stations) {
             const label = el('label'), input = el('input'); input.type = 'checkbox'; input.dataset.station = station.id;
             input.checked = selected.includes(station.id);
-            input.onchange = () => { selected = [...document.querySelectorAll('[data-station]:checked')].map(x => x.dataset.station); reconcile(); };
+            input.onchange = () => { for(const id of station.tracks) input.checked?selectedTracks.add(id):selectedTracks.delete(id); reconcile(); syncSelection(); };
             label.append(input,document.createTextNode(station.name + ' · ' + station.tracks.length + '首')); field.append(label);
         }
         $('#stations').append(field);
@@ -241,14 +231,37 @@ try {
     if (saved?.current && nativeIds().includes(saved.current)) ap.list.switch(nativeIds().indexOf(saved.current));
     applyMode(mode,true); ap.pause(); draw();
     status.textContent = migrated ? '已迁移电台/顺序/当前歌曲；旧版隐藏移除与已播记录已重置 · 点击开启声音' : '默认关闭 · 点击开启声音';
-    function selectStations(stationIds, checked) {
-        for (const input of document.querySelectorAll('[data-station]'))
-            if (stationIds.includes(input.dataset.station)) input.checked = checked;
-        selected = [...document.querySelectorAll('[data-station]:checked')].map(x => x.dataset.station);
-        reconcile();
-        $('#stations').dispatchEvent(new Event('change', {bubbles:true}));
+    function syncSelection() {
+        for(const input of document.querySelectorAll('[data-station]')){
+            const station=stations.find(s=>s.id===input.dataset.station),n=station.tracks.filter(id=>selectedTracks.has(id)).length;
+            input.checked=station.tracks.length>0&&n===station.tracks.length;input.indeterminate=n>0&&n<station.tracks.length;
+        }
+        selected=[...document.querySelectorAll('[data-station]:checked')].map(x=>x.dataset.station);
+        for(const input of document.querySelectorAll('[data-song]'))input.checked=selectedTracks.has(input.dataset.song);
+        $('#track-count').textContent='已选 '+selectedTracks.size+' / '+tracks.size+' 首 · 搜索不改变选择或队列';
+        save();$('#stations').dispatchEvent(new Event('change',{bubbles:true}));
     }
-    window.liveMusic = {ap,catalog,current,upcoming,edit,reconcile,selectStations,playbackOrder,engine:'APlayer 1.10.1 native List/player'};
+    function selectStations(stationIds, checked) {
+        for(const station of stations.filter(s=>stationIds.includes(s.id)))for(const id of station.tracks)checked?selectedTracks.add(id):selectedTracks.delete(id);
+        reconcile();syncSelection();
+    }
+    function selectTrack(id,checked){if(!tracks.has(id))return;if(checked&&selectedTracks.has(id)&&!nativeIds().includes(id)){membership(()=>ap.list.add([audioOptions(id)]));draw();save();return;}checked?selectedTracks.add(id):selectedTracks.delete(id);reconcile();syncSelection();}
+    const fold=text=>String(text||'').normalize('NFKC').toLocaleLowerCase().replace(/\s+/g,' ').trim();
+    const searchRows=catalog.tracks.map(t=>({id:t.id,text:fold([t.name,t.artist,...catalog.groups.filter(g=>g.stations.some(s=>s.tracks.includes(t.id))).map(g=>g.name),...stations.filter(s=>s.tracks.includes(t.id)).map(s=>s.name)].join(' '))}));
+    function renderLibrary(){
+        const tokens=fold($('#track-search').value).split(' ').filter(Boolean),rows=searchRows.filter(r=>tokens.every(t=>r.text.includes(t)));
+        const fragment=document.createDocumentFragment();
+        for(const row of rows){
+            const t=tracks.get(row.id),li=el('li'),label=el('label'),box=el('input');box.type='checkbox';box.dataset.song=t.id;box.checked=selectedTracks.has(t.id);box.onchange=()=>selectTrack(t.id,box.checked);
+            label.append(box,document.createTextNode(t.name+' · '+(t.artist||'未知艺人')));li.append(label);
+            for(const [text,action] of [['立即播放','play'],['下一首播放','priority']]){const button=el('button',text);button.type='button';button.onclick=()=>{if(!nativeIds().includes(t.id))selectTrack(t.id,true);edit(action,t.id);};li.append(button);}
+            fragment.append(li);
+        }
+        $('#track-results').replaceChildren(fragment);$('#search-count').textContent='找到 '+rows.length+' 首';
+    }
+    let searchTimer;$('#track-search').oninput=()=>{clearTimeout(searchTimer);searchTimer=setTimeout(renderLibrary,100);};
+    renderLibrary();syncSelection();
+    window.liveMusic = {ap,catalog,current,upcoming,edit,reconcile,selectStations,selectTrack,shuffleQueue,selectedTrackIds:()=>[...selectedTracks],playbackOrder,engine:'APlayer 1.10.1 native List/player'};
     window.dispatchEvent(new Event('live-music-ready'));
     window.addEventListener('pagehide', () => { save(); ap.pause(); });
 } catch (error) { status.textContent = '播放器加载失败：' + error.message; }
